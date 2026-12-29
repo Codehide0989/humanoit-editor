@@ -1,0 +1,12 @@
+.git
+node_modules
+output
+dist
+coverage
+.vite
+.env
+.env.*
+*.log
+tmp
+tests
+docs/images
